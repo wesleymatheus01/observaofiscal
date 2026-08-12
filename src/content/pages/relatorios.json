@@ -1,0 +1,238 @@
+{
+  "hero": {
+    "eyebrow": "Biblioteca Fiscal",
+    "title": "Relatórios e Publicações",
+    "subtitle": "Acesse os relatórios periódicos, notas técnicas e análises do Observa o Fiscal. Todos os documentos são baseados em dados oficiais e de acesso livre."
+  },
+  "filters": {
+    "searchPlaceholder": "Buscar relatório ou publicação...",
+    "categoryLabel": "Categoria",
+    "yearLabel": "Ano",
+    "categories": [
+      {
+        "id": "c0",
+        "value": "todos",
+        "label": "Todos"
+      },
+      {
+        "id": "c1",
+        "value": "relatorio",
+        "label": "Relatórios"
+      },
+      {
+        "id": "c2",
+        "value": "nota",
+        "label": "Notas Técnicas"
+      },
+      {
+        "id": "c3",
+        "value": "analise",
+        "label": "Análises"
+      },
+      {
+        "id": "c4",
+        "value": "boletim",
+        "label": "Boletins"
+      }
+    ],
+    "years": [
+      {
+        "id": "y0",
+        "value": "todos",
+        "label": "Todos os anos"
+      },
+      {
+        "id": "y1",
+        "value": "2026",
+        "label": "2026"
+      },
+      {
+        "id": "y2",
+        "value": "2025",
+        "label": "2025"
+      },
+      {
+        "id": "y3",
+        "value": "2024",
+        "label": "2024"
+      },
+      {
+        "id": "y4",
+        "value": "2023",
+        "label": "2023"
+      }
+    ]
+  },
+  "featured": {
+    "eyebrow": "Publicação em destaque",
+    "title": "Relatório Anual de Conformidade Fiscal 2025",
+    "description": "Análise abrangente do cumprimento da LRF por todos os entes federativos no exercício de 2025. Inclui ranking completo, séries históricas e diagnóstico por região.",
+    "meta": "Dezembro de 2025 · 84 páginas · PDF",
+    "badge": "Novo",
+    "downloadLabel": "Baixar relatório",
+    "downloadUrl": "#"
+  },
+  "publications": [
+    {
+      "id": "pub01",
+      "category": "relatorio",
+      "year": "2025",
+      "title": "Relatório Anual de Conformidade Fiscal 2025",
+      "description": "Análise completa do cumprimento da LRF por União, Estados e Municípios no exercício de 2025.",
+      "date": "Dezembro de 2025",
+      "pages": 84,
+      "badge": "Novo",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub02",
+      "category": "nota",
+      "year": "2025",
+      "title": "Nota Técnica: Gastos com Pessoal no 2º Semestre de 2025",
+      "description": "Análise detalhada dos limites de gastos com pessoal por categoria de ente, com alertas e tendências.",
+      "date": "Novembro de 2025",
+      "pages": 22,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub03",
+      "category": "boletim",
+      "year": "2025",
+      "title": "Boletim Fiscal — 3º Trimestre 2025",
+      "description": "Monitoramento trimestral dos principais indicadores fiscais. Destaques: melhora no Centro-Oeste e alerta no Norte.",
+      "date": "Outubro de 2025",
+      "pages": 12,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub04",
+      "category": "analise",
+      "year": "2025",
+      "title": "Análise: Dívida Consolidada dos Estados — Tendências 2020–2025",
+      "description": "Estudo longitudinal da evolução da dívida consolidada dos 26 estados e DF ao longo de cinco anos.",
+      "date": "Setembro de 2025",
+      "pages": 38,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub05",
+      "category": "nota",
+      "year": "2025",
+      "title": "Nota Técnica: Transparência Ativa nos Municípios",
+      "description": "Avaliação do cumprimento das obrigações de transparência ativa em 200 municípios selecionados.",
+      "date": "Agosto de 2025",
+      "pages": 18,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub06",
+      "category": "boletim",
+      "year": "2025",
+      "title": "Boletim Fiscal — 2º Trimestre 2025",
+      "description": "Monitoramento trimestral com foco em operações de crédito e limites de endividamento.",
+      "date": "Julho de 2025",
+      "pages": 12,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub07",
+      "category": "relatorio",
+      "year": "2024",
+      "title": "Relatório Anual de Conformidade Fiscal 2024",
+      "description": "Análise completa do cumprimento da LRF no exercício de 2024, com comparativo histórico desde 2020.",
+      "date": "Dezembro de 2024",
+      "pages": 76,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub08",
+      "category": "analise",
+      "year": "2024",
+      "title": "Análise: Impacto da Emenda Constitucional 109 na LRF",
+      "description": "Estudo sobre os efeitos da EC 109/2021 nos limites fiscais e no comportamento dos entes federativos.",
+      "date": "Outubro de 2024",
+      "pages": 44,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub09",
+      "category": "nota",
+      "year": "2024",
+      "title": "Nota Técnica: Municípios em Situação Crítica — 2024",
+      "description": "Identificação e análise dos municípios com ICF abaixo de 40 pontos e risco de intervenção fiscal.",
+      "date": "Agosto de 2024",
+      "pages": 26,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub10",
+      "category": "boletim",
+      "year": "2024",
+      "title": "Boletim Fiscal — 4º Trimestre 2024",
+      "description": "Fechamento do exercício 2024 com balanço dos limites atingidos e perspectivas para 2025.",
+      "date": "Janeiro de 2025",
+      "pages": 14,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub11",
+      "category": "relatorio",
+      "year": "2023",
+      "title": "Relatório Anual de Conformidade Fiscal 2023",
+      "description": "Primeiro relatório anual do Observa o Fiscal, com metodologia detalhada e ranking inaugural.",
+      "date": "Dezembro de 2023",
+      "pages": 68,
+      "badge": "",
+      "downloadUrl": "#"
+    },
+    {
+      "id": "pub12",
+      "category": "analise",
+      "year": "2023",
+      "title": "Análise: Recuperação Fiscal Pós-Pandemia",
+      "description": "Avaliação do processo de reequilíbrio fiscal dos entes após as medidas emergenciais de 2020–2021.",
+      "date": "Setembro de 2023",
+      "pages": 52,
+      "badge": "",
+      "downloadUrl": "#"
+    }
+  ],
+  "stats": [
+    {
+      "id": "s1",
+      "value": "12",
+      "label": "Publicações"
+    },
+    {
+      "id": "s2",
+      "value": "4",
+      "label": "Relatórios anuais"
+    },
+    {
+      "id": "s3",
+      "value": "5.570",
+      "label": "Entes monitorados"
+    },
+    {
+      "id": "s4",
+      "value": "100%",
+      "label": "Acesso gratuito"
+    }
+  ],
+  "cta": {
+    "title": "Quer ser notificado sobre novas publicações?",
+    "subtitle": "Cadastre seu e-mail e receba os relatórios do Observa o Fiscal assim que forem publicados.",
+    "placeholder": "seu@email.com.br",
+    "button": "Quero receber",
+    "disclaimer": "Sem spam. Apenas publicações do Observa o Fiscal. Cancele quando quiser."
+  }
+}

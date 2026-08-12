@@ -1,0 +1,446 @@
+{
+  "hero": {
+    "eyebrow": "Painel de Indicadores",
+    "title": "Monitoramento da Lei de Responsabilidade Fiscal",
+    "subtitle": "Acompanhe os principais indicadores fiscais de União, Estados e Capitais. Dados reais extraídos do Siconfi — referência: 1º quadrimestre de 2026."
+  },
+  "kpis": [
+    {
+      "id": "k1",
+      "label": "Total de entes monitorados",
+      "sub": "União, estados e municípios"
+    },
+    {
+      "id": "k2",
+      "label": "Em conformidade com a LRF",
+      "sub": "Abaixo dos limites legais"
+    },
+    {
+      "id": "k3",
+      "label": "ICF médio nacional",
+      "sub": "Índice de Conformidade Fiscal"
+    },
+    {
+      "id": "k4",
+      "label": "Entes em situação crítica",
+      "sub": "ICF abaixo de 50 pontos"
+    }
+  ],
+  "filters": {
+    "entityLabel": "Ente",
+    "indicatorLabel": "Indicador",
+    "periodLabel": "Período",
+    "entities": [
+      {
+        "id": "fe1",
+        "label": "Todos",
+        "value": "todos"
+      },
+      {
+        "id": "fe2",
+        "label": "União",
+        "value": "uniao"
+      },
+      {
+        "id": "fe3",
+        "label": "Estados",
+        "value": "estados"
+      },
+      {
+        "id": "fe4",
+        "label": "Municípios",
+        "value": "municipios"
+      }
+    ],
+    "indicators": [
+      {
+        "id": "fi1",
+        "label": "Gastos com Pessoal",
+        "value": "pessoal"
+      },
+      {
+        "id": "fi2",
+        "label": "Dívida Consolidada",
+        "value": "divida"
+      },
+      {
+        "id": "fi3",
+        "label": "ICF Geral",
+        "value": "icf"
+      }
+    ],
+    "periods": [
+      {
+        "id": "fp1",
+        "label": "1º quad. 2026",
+        "value": "2026-1"
+      },
+      {
+        "id": "fp2",
+        "label": "3º quad. 2025",
+        "value": "2025-3"
+      },
+      {
+        "id": "fp3",
+        "label": "2º quad. 2025",
+        "value": "2025-2"
+      },
+      {
+        "id": "fp4",
+        "label": "1º quad. 2025",
+        "value": "2025-1"
+      },
+      {
+        "id": "fp5",
+        "label": "3º quad. 2024",
+        "value": "2024-3"
+      },
+      {
+        "id": "fp6",
+        "label": "2º quad. 2024",
+        "value": "2024-2"
+      },
+      {
+        "id": "fp7",
+        "label": "1º quad. 2024",
+        "value": "2024-1"
+      },
+      {
+        "id": "fp8",
+        "label": "3º quad. 2023",
+        "value": "2023-3"
+      },
+      {
+        "id": "fp9",
+        "label": "2º quad. 2023",
+        "value": "2023-2"
+      },
+      {
+        "id": "fp10",
+        "label": "1º quad. 2023",
+        "value": "2023-1"
+      }
+    ]
+  },
+  "pessoalSeries": {
+    "title": "Gastos com Pessoal / RCL (%)",
+    "subtitle": "Evolução quadrimestral por categoria de ente — limites reais médios por categoria (art. 20 da LRF)",
+    "years": [
+      "1Q/23",
+      "2Q/23",
+      "3Q/23",
+      "1Q/24",
+      "2Q/24",
+      "3Q/24",
+      "1Q/25",
+      "2Q/25",
+      "3Q/25",
+      "1Q/26"
+    ],
+    "limits": [
+      {
+        "id": "lim-uniao",
+        "name": "Limite União Federal (38%)",
+        "value": 38,
+        "color": "#0D6E7A"
+      },
+      {
+        "id": "lim-estado",
+        "name": "Limite Estados (média) (49%)",
+        "value": 49,
+        "color": "#0d377a"
+      },
+      {
+        "id": "lim-capital",
+        "name": "Limite Capitais (média) (54%)",
+        "value": 54,
+        "color": "#7a190d"
+      }
+    ],
+    "series": [
+      {
+        "id": "uniao",
+        "name": "União Federal",
+        "color": "#0D6E7A",
+        "values": [
+          19.2,
+          20.6,
+          20.5,
+          20.2,
+          19.4,
+          18.2,
+          17.7,
+          17.9,
+          18.7,
+          18.6
+        ]
+      },
+      {
+        "id": "estado",
+        "name": "Estados (média)",
+        "color": "#0d377a",
+        "values": [
+          42.9,
+          44.0,
+          43.4,
+          42.8,
+          42.9,
+          42.4,
+          42.3,
+          41.7,
+          41.5,
+          42.0
+        ]
+      },
+      {
+        "id": "capital",
+        "name": "Capitais (média)",
+        "color": "#7a190d",
+        "values": [
+          44.9,
+          45.4,
+          44.9,
+          44.0,
+          43.7,
+          43.6,
+          43.5,
+          43.2,
+          43.0,
+          43.2
+        ]
+      }
+    ],
+    "periodValues": [
+      "2023-1",
+      "2023-2",
+      "2023-3",
+      "2024-1",
+      "2024-2",
+      "2024-3",
+      "2025-1",
+      "2025-2",
+      "2025-3",
+      "2026-1"
+    ]
+  },
+  "dividaSeries": {
+    "title": "Dívida Consolidada Líquida / RCL (%)",
+    "subtitle": "Evolução quadrimestral — limite: 200% RCL estados, 120% municípios (Res. SF 40/2001); sem teto fixo para a União",
+    "years": [
+      "1Q/23",
+      "2Q/23",
+      "3Q/23",
+      "1Q/24",
+      "2Q/24",
+      "3Q/24",
+      "1Q/25",
+      "2Q/25",
+      "3Q/25",
+      "1Q/26"
+    ],
+    "series": [
+      {
+        "id": "uniao",
+        "name": "União Federal",
+        "color": "#0D6E7A",
+        "values": [
+          431.1,
+          449.2,
+          499.7,
+          516.9,
+          538.4,
+          539.7,
+          502.7,
+          520.8,
+          537.0,
+          546.7
+        ]
+      },
+      {
+        "id": "estado",
+        "name": "Estados (média)",
+        "color": "#0d377a",
+        "values": [
+          37.0,
+          36.0,
+          42.4,
+          34.9,
+          36.8,
+          42.9,
+          35.6,
+          33.9,
+          41.2,
+          36.2
+        ]
+      },
+      {
+        "id": "capital",
+        "name": "Capitais (média)",
+        "color": "#7a190d",
+        "values": [
+          0.2,
+          0.3,
+          7.5,
+          2.4,
+          6.6,
+          13.7,
+          6.0,
+          6.8,
+          11.0,
+          5.0
+        ]
+      }
+    ],
+    "periodValues": [
+      "2023-1",
+      "2023-2",
+      "2023-3",
+      "2024-1",
+      "2024-2",
+      "2024-3",
+      "2025-1",
+      "2025-2",
+      "2025-3",
+      "2026-1"
+    ]
+  },
+  "conformidadeDistribuicao": {
+    "title": "Distribuição do ICF",
+    "subtitle": "1º quadrimestre de 2026 — todos os entes monitorados",
+    "bars": [
+      {
+        "id": "b1",
+        "label": "Conforme (≥ 80)",
+        "pct": 0,
+        "color": "emerald"
+      },
+      {
+        "id": "b2",
+        "label": "Bom (70–79)",
+        "pct": 25,
+        "color": "primary"
+      },
+      {
+        "id": "b3",
+        "label": "Regular (50–69)",
+        "pct": 65,
+        "color": "amber"
+      },
+      {
+        "id": "b4",
+        "label": "Crítico (< 50)",
+        "pct": 9,
+        "color": "red"
+      }
+    ]
+  },
+  "destaques": {
+    "title": "Destaques do período",
+    "items": [
+      {
+        "id": "dest1",
+        "type": "positivo",
+        "title": "São Paulo lidera o Índice de Aderência à LRF",
+        "text": "Com índice de 79 pontos, São Paulo tem gastos com pessoal de 26.3% da RCL e DCL/RCL de 14.3%."
+      },
+      {
+        "id": "dest2",
+        "type": "alerta",
+        "title": "Minas Gerais permanece em situação crítica",
+        "text": "Índice de 31 pontos — DCL/RCL de 153.5% da RCL e gastos com pessoal de 48.1%."
+      },
+      {
+        "id": "dest3",
+        "type": "positivo",
+        "title": "Pontualidade da entrega ao Siconfi",
+        "text": "Todos os entes monitorados entregaram RREO e RGF referentes a este período."
+      },
+      {
+        "id": "dest4",
+        "type": "alerta",
+        "title": "Nenhum ente atinge a faixa 'conforme' neste período",
+        "text": "Nenhum dos entes monitorados chega a 80 pontos no Índice de Aderência à LRF no período de referência."
+      }
+    ]
+  },
+  "metodologia": {
+    "title": "Nota Metodológica",
+    "intro": "Os gráficos e indicadores do Painel são construídos a partir dos relatórios fiscais obrigatórios publicados pelos entes federativos no Siconfi (Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro), gerido pela Secretaria do Tesouro Nacional (STN).",
+    "graficos": [
+      {
+        "id": "g1",
+        "titulo": "Gastos com Pessoal — Evolução por Categoria",
+        "descricao": "Exibe o percentual da Receita Corrente Líquida (RCL) comprometido com despesas de pessoal, por categoria de ente, ao longo dos semestres. As linhas tracejadas indicam os limites máximos da LRF: 50% para a União (art. 20, I) e 60% para estados e municípios (art. 20, II e III). Valores acima do limite prudencial (95% do teto) já configuram vedações legais."
+      },
+      {
+        "id": "g2",
+        "titulo": "Dívida Consolidada Líquida — Evolução",
+        "descricao": "Mostra a razão entre a Dívida Consolidada Líquida (DCL) e a RCL de cada categoria de ente. Os limites são estabelecidos pelo Senado Federal (Res. SF 40/2001): 200% da RCL para estados e 120% para municípios. A União não possui teto legal fixado pela LRF, mas é monitorada pelo Conselho de Gestão Fiscal."
+      },
+      {
+        "id": "g3",
+        "titulo": "Distribuição do ICF — Período atual",
+        "descricao": "Gráfico de barras horizontais que mostra a proporção de entes em cada faixa do Índice de Aderência à LRF: Conforme (≥ 80), Bom (70–79), Regular (50–69) e Crítico (< 50). O índice pondera DCL/RCL (35%), gastos com pessoal (35%), resultado primário (15%) e pontualidade da entrega ao Siconfi (15%)."
+      }
+    ],
+    "indicadores": [
+      {
+        "id": "i1",
+        "nome": "RCL — Receita Corrente Líquida",
+        "def": "Base de cálculo dos limites da LRF. Corresponde ao somatório das receitas correntes deduzidas as transferências constitucionais, contribuições previdenciárias e outras deduções previstas em lei (art. 2º, IV da LRF)."
+      },
+      {
+        "id": "i2",
+        "nome": "Gastos com Pessoal",
+        "def": "Soma das despesas com servidores ativos, inativos e pensionistas, incluindo encargos sociais e contribuições patronais. Apurado no RREO — Demonstrativo da Despesa com Pessoal."
+      },
+      {
+        "id": "i3",
+        "nome": "Dívida Consolidada Líquida (DCL)",
+        "def": "Dívida Consolidada (empréstimos, financiamentos e títulos) deduzida das disponibilidades de caixa e equivalentes. Apurada no RGF — Demonstrativo da Dívida Consolidada Líquida."
+      },
+      {
+        "id": "i4",
+        "nome": "Operações de Crédito",
+        "def": "Compromissos financeiros assumidos pelo ente em razão de mútuo, abertura de crédito, emissão de títulos e outros instrumentos de captação de recursos. Limite: 16% da RCL por exercício (art. 32 da LRF)."
+      },
+      {
+        "id": "i5",
+        "nome": "Índice de Aderência à LRF",
+        "def": "Índice sintético próprio do Observa o Fiscal, de 0 a 100 pontos, calculado a partir de dados reais do Siconfi. Não é um indicador oficial do governo federal."
+      }
+    ],
+    "aviso": "O Índice de Aderência à LRF é calculado a partir de dados reais do Siconfi/STN, com metodologia própria do Observa o Fiscal — não substitui os demonstrativos oficiais. Para fins legais ou acadêmicos, consulte diretamente o portal do Siconfi (siconfi.tesouro.gov.br)."
+  },
+  "fonte": "Fonte: Siconfi/STN, RREO e RGF — referência 1º quadrimestre de 2026. Índice de Aderência à LRF com metodologia própria do Observa o Fiscal.",
+  "kpisByEntity": [
+    {
+      "value": "todos",
+      "entes": "55",
+      "conformidade": "0%",
+      "icf": "64",
+      "alertas": "5"
+    },
+    {
+      "value": "uniao",
+      "entes": "1",
+      "conformidade": "0%",
+      "icf": "66",
+      "alertas": "0"
+    },
+    {
+      "value": "estados",
+      "entes": "27",
+      "conformidade": "0%",
+      "icf": "60",
+      "alertas": "5"
+    },
+    {
+      "value": "municipios",
+      "entes": "27",
+      "conformidade": "0%",
+      "icf": "68",
+      "alertas": "0"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "hero": {
+    "eyebrow": "Fale conosco",
+    "title": "Entre em contato com o Observa o Fiscal",
+    "subtitle": "Dúvidas, sugestões, parcerias ou contribuições de dados? Estamos à disposição."
+  },
+  "form": {
+    "title": "Envie sua mensagem",
+    "subtitle": "Respondemos em até 2 dias úteis.",
+    "fields": {
+      "name": "Nome completo",
+      "email": "E-mail",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "messagePlaceholder": "Descreva sua dúvida, sugestão ou proposta de colaboração..."
+    },
+    "subjects": [
+      {
+        "id": "s1",
+        "value": "duvida",
+        "label": "Dúvida sobre os dados"
+      },
+      {
+        "id": "s2",
+        "value": "sugestao",
+        "label": "Sugestão de melhoria"
+      },
+      {
+        "id": "s3",
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "id": "s4",
+        "value": "imprensa",
+        "label": "Imprensa e mídia"
+      },
+      {
+        "id": "s5",
+        "value": "outro",
+        "label": "Outro assunto"
+      }
+    ],
+    "submitLabel": "Enviar mensagem",
+    "sendingLabel": "Enviando...",
+    "successTitle": "Mensagem enviada!",
+    "successText": "Obrigado pelo contato. Responderemos em até 2 dias úteis no e-mail informado.",
+    "errorText": "Não foi possível enviar a mensagem. Tente novamente ou escreva diretamente para contato@observaofiscal.org."
+  },
+  "info": {
+    "title": "Informações de contato",
+    "email": "contato@observaofiscal.org",
+    "emailLabel": "E-mail institucional",
+    "responseTime": "Respondemos em até 2 dias úteis",
+    "responseTimeLabel": "Tempo de resposta",
+    "availability": "Segunda a sexta, 9h–18h",
+    "availabilityLabel": "Disponibilidade"
+  },
+  "topics": {
+    "title": "Como podemos ajudar?",
+    "items": [
+      {
+        "id": "t1",
+        "icon": "database",
+        "title": "Dados e metodologia",
+        "text": "Dúvidas sobre as fontes de dados, cálculo do ICF ou interpretação dos indicadores."
+      },
+      {
+        "id": "t2",
+        "icon": "users",
+        "title": "Parcerias institucionais",
+        "text": "Colaborações com universidades, institutos de pesquisa, ONGs e veículos de imprensa."
+      },
+      {
+        "id": "t3",
+        "icon": "newspaper",
+        "title": "Imprensa e mídia",
+        "text": "Solicitações de entrevista, comentários técnicos e material de apoio para jornalistas."
+      },
+      {
+        "id": "t4",
+        "icon": "lightbulb",
+        "title": "Sugestões e contribuições",
+        "text": "Ideias para novas análises, indicadores ou entes a monitorar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0D6E7A"/>
+
+  <!-- Grid pattern -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Decorative bar chart (right side) -->
+  <g opacity="0.12">
+    <rect x="820" y="280" width="40" height="200" rx="4" fill="white"/>
+    <rect x="875" y="220" width="40" height="260" rx="4" fill="white"/>
+    <rect x="930" y="300" width="40" height="180" rx="4" fill="white"/>
+    <rect x="985" y="180" width="40" height="300" rx="4" fill="white"/>
+    <rect x="1040" y="240" width="40" height="240" rx="4" fill="white"/>
+    <rect x="1095" y="200" width="40" height="280" rx="4" fill="white"/>
+  </g>
+
+  <!-- Left accent bar -->
+  <rect x="80" y="80" width="4" height="470" rx="2" fill="rgba(255,255,255,0.3)"/>
+
+  <!-- Eyebrow -->
+  <text x="104" y="160" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="rgba(255,255,255,0.6)" letter-spacing="3">LEI DE RESPONSABILIDADE FISCAL · LC 101/2000</text>
+
+  <!-- Main title -->
+  <text x="104" y="260" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="white">Observa o Fiscal</text>
+
+  <!-- Subtitle -->
+  <text x="104" y="320" font-family="system-ui, sans-serif" font-size="26" fill="rgba(255,255,255,0.75)">Observatório da Lei de Responsabilidade Fiscal</text>
+  <text x="104" y="358" font-family="system-ui, sans-serif" font-size="26" fill="rgba(255,255,255,0.75)">no Brasil</text>
+
+  <!-- Stats row -->
+  <g transform="translate(104, 430)">
+    <!-- Stat 1 -->
+    <rect width="180" height="80" rx="12" fill="rgba(255,255,255,0.12)"/>
+    <text x="90" y="32" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="white" text-anchor="middle">5.570</text>
+    <text x="90" y="56" font-family="system-ui, sans-serif" font-size="13" fill="rgba(255,255,255,0.65)" text-anchor="middle">entes monitorados</text>
+
+    <!-- Stat 2 -->
+    <rect x="196" width="180" height="80" rx="12" fill="rgba(255,255,255,0.12)"/>
+    <text x="286" y="32" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="white" text-anchor="middle">62%</text>
+    <text x="286" y="56" font-family="system-ui, sans-serif" font-size="13" fill="rgba(255,255,255,0.65)" text-anchor="middle">em conformidade</text>
+
+    <!-- Stat 3 -->
+    <rect x="392" width="180" height="80" rx="12" fill="rgba(255,255,255,0.12)"/>
+    <text x="482" y="32" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="white" text-anchor="middle">ICF 67</text>
+    <text x="482" y="56" font-family="system-ui, sans-serif" font-size="13" fill="rgba(255,255,255,0.65)" text-anchor="middle">média nacional</text>
+  </g>
+
+  <!-- Domain -->
+  <text x="104" y="590" font-family="system-ui, sans-serif" font-size="18" fill="rgba(255,255,255,0.45)">observaofiscal.org</text>
+</svg>

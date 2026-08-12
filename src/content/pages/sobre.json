@@ -1,0 +1,112 @@
+{
+  "hero": {
+    "eyebrow": "Quem somos",
+    "title": "Uma iniciativa cidadã pelo controle social das contas públicas",
+    "subtitle": "O Observa o Fiscal nasceu da convicção de que a transparência orçamentária não deve ser apenas uma obrigação legal dos governantes, mas uma ferramenta acessível a qualquer cidadão."
+  },
+  "mission": {
+    "title": "Nossa Missão",
+    "text": "Traduzir a complexidade das contas públicas e monitorar o cumprimento da Lei de Responsabilidade Fiscal, transformando dados governamentais em informação clara para fortalecer o controle social e garantir a responsabilidade na gestão do dinheiro público."
+  },
+  "story": {
+    "title": "Por que existimos",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "O Observa o Fiscal é uma iniciativa cidadã e independente dedicada a monitorar, traduzir e fiscalizar as contas públicas fiscais, com foco rigoroso no cumprimento da Lei de Responsabilidade Fiscal (LRF)."
+      },
+      {
+        "id": "p2",
+        "text": "Nascemos da convicção de que a transparência orçamentária não deve ser apenas uma obrigação legal dos governantes, mas uma ferramenta acessível a qualquer cidadão. O dinheiro público pertence à sociedade, e entender como ele é gerido é o primeiro passo para garantir serviços públicos de qualidade e um futuro financeiro sustentável para a nossa comunidade."
+      },
+      {
+        "id": "p3",
+        "text": "Atuamos de forma estritamente técnica, apartidária e baseada em dados oficiais. Nosso papel é transformar relatórios fiscais complexos em diagnósticos claros, permitindo que a população acompanhe de perto os limites de gastos com pessoal, o endividamento e o equilíbrio das contas públicas."
+      }
+    ]
+  },
+  "pillars": {
+    "title": "Nossos Pilares",
+    "items": [
+      {
+        "id": "p1",
+        "icon": "shield",
+        "title": "Independência",
+        "description": "Sem vínculos políticos ou partidários na análise dos dados públicos. Nossa única fidelidade é com a verdade dos números."
+      },
+      {
+        "id": "p2",
+        "icon": "database",
+        "title": "Rigor Técnico",
+        "description": "Informações extraídas diretamente de fontes oficiais de transparência — Siconfi, RREO, RGF e portais de transparência dos entes."
+      },
+      {
+        "id": "p3",
+        "icon": "users",
+        "title": "Linguagem Cidadã",
+        "description": "Termos jurídicos e econômicos traduzidos para o entendimento de todos. Acreditamos que qualquer cidadão pode e deve entender as contas públicas."
+      }
+    ]
+  },
+  "methodology": {
+    "title": "Nossa Metodologia",
+    "subtitle": "Como transformamos dados oficiais em diagnósticos acessíveis",
+    "steps": [
+      {
+        "id": "m1",
+        "number": "01",
+        "title": "Coleta de dados oficiais",
+        "description": "Extraímos dados diretamente do Siconfi (Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro), portais de transparência e relatórios obrigatórios como o RREO e o RGF."
+      },
+      {
+        "id": "m2",
+        "number": "02",
+        "title": "Verificação e padronização",
+        "description": "Cada dado é verificado contra as fontes primárias e padronizado segundo os parâmetros da LRF, garantindo comparabilidade entre entes de diferentes portes e regiões."
+      },
+      {
+        "id": "m3",
+        "number": "03",
+        "title": "Cálculo do Índice de Conformidade",
+        "description": "Aplicamos uma metodologia própria que pondera o cumprimento dos limites de pessoal, dívida consolidada, operações de crédito e transparência ativa para gerar um índice comparável."
+      },
+      {
+        "id": "m4",
+        "number": "04",
+        "title": "Tradução e publicação",
+        "description": "Os resultados são traduzidos em linguagem acessível, com visualizações claras e contexto histórico, e publicados em nosso painel e relatórios periódicos."
+      }
+    ]
+  },
+  "lrf": {
+    "title": "O que é a Lei de Responsabilidade Fiscal?",
+    "subtitle": "Entenda a lei que regula as finanças públicas no Brasil",
+    "text": "A Lei Complementar nº 101/2000, conhecida como Lei de Responsabilidade Fiscal (LRF), estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal. Ela define limites para gastos com pessoal, endividamento e operações de crédito, além de exigir transparência e prestação de contas periódica de todos os entes da Federação.",
+    "highlights": [
+      {
+        "id": "h1",
+        "label": "Limite de pessoal — União",
+        "value": "50%",
+        "description": "da Receita Corrente Líquida"
+      },
+      {
+        "id": "h2",
+        "label": "Limite de pessoal — Estados e Municípios",
+        "value": "60%",
+        "description": "da Receita Corrente Líquida"
+      },
+      {
+        "id": "h3",
+        "label": "Vigência da LRF",
+        "value": "2000",
+        "description": "Lei Complementar nº 101"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Quer colaborar com o Observa o Fiscal?",
+    "subtitle": "Somos uma iniciativa aberta. Se você é pesquisador, jornalista, servidor público ou cidadão engajado, entre em contato.",
+    "button": "Fale conosco",
+    "secondaryButton": "Ver o Painel de Indicadores"
+  }
+}

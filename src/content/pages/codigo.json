@@ -1,0 +1,155 @@
+{
+  "hero": {
+    "eyebrow": "Código Aberto",
+    "title": "Transparência também no código",
+    "subtitle": "O Observa o Fiscal é um projeto de código aberto. Acreditamos que a transparência pública começa pela transparência técnica — qualquer pessoa pode auditar, contribuir ou reutilizar este projeto."
+  },
+  "github": {
+    "label": "Repositório no GitHub",
+    "url": "https://github.com/observaofiscal/observaofiscal",
+    "buttonLabel": "Ver no GitHub",
+    "note": "O repositório será publicado em breve. Cadastre-se para ser notificado."
+  },
+  "license": {
+    "title": "Licença",
+    "name": "MIT License",
+    "year": "2025",
+    "holder": "Observa o Fiscal",
+    "summary": "Você pode usar, copiar, modificar, distribuir e sublicenciar este software livremente, inclusive para fins comerciais, desde que mantenha o aviso de copyright original.",
+    "fullText": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software."
+  },
+  "stack": {
+    "title": "Stack tecnológica",
+    "subtitle": "Tecnologias modernas, abertas e bem documentadas.",
+    "items": [
+      {
+        "id": "s1",
+        "category": "Frontend",
+        "name": "React 19 + TypeScript",
+        "description": "Interface reativa com tipagem estática. Componentes funcionais com hooks modernos.",
+        "icon": "react"
+      },
+      {
+        "id": "s2",
+        "category": "Frontend",
+        "name": "Vite + SSR",
+        "description": "Build ultrarrápido com renderização no servidor para SEO e performance.",
+        "icon": "vite"
+      },
+      {
+        "id": "s3",
+        "category": "Frontend",
+        "name": "Tailwind CSS + shadcn/ui",
+        "description": "Estilização utilitária com componentes acessíveis baseados em Radix UI.",
+        "icon": "tailwind"
+      },
+      {
+        "id": "s4",
+        "category": "Frontend",
+        "name": "React Router v7",
+        "description": "Roteamento com data loaders para SSR e navegação client-side.",
+        "icon": "router"
+      },
+      {
+        "id": "s5",
+        "category": "Backend",
+        "name": "Express.js",
+        "description": "Servidor HTTP leve para rotas de API e renderização SSR.",
+        "icon": "express"
+      },
+      {
+        "id": "s6",
+        "category": "Backend",
+        "name": "Node.js",
+        "description": "Runtime JavaScript no servidor. Compatível com Alpine Linux (musl).",
+        "icon": "node"
+      },
+      {
+        "id": "s7",
+        "category": "Dados",
+        "name": "JSON + content layer",
+        "description": "Dados fiscais em arquivos JSON versionados, editáveis inline pelo CMS.",
+        "icon": "json"
+      },
+      {
+        "id": "s8",
+        "category": "Dados",
+        "name": "Siconfi / STN",
+        "description": "Fonte primária: Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro.",
+        "icon": "data"
+      }
+    ]
+  },
+  "architecture": {
+    "title": "Arquitetura",
+    "subtitle": "Estrutura de pastas e decisões de design do projeto.",
+    "items": [
+      {
+        "id": "a1",
+        "path": "src/pages/",
+        "description": "Páginas da aplicação — cada arquivo é uma rota pública."
+      },
+      {
+        "id": "a2",
+        "path": "src/components/",
+        "description": "Componentes reutilizáveis de UI, incluindo gráficos e visualizações."
+      },
+      {
+        "id": "a3",
+        "path": "src/content/",
+        "description": "Dados e textos editáveis — publicações, ranking, indicadores."
+      },
+      {
+        "id": "a4",
+        "path": "src/server/",
+        "description": "Servidor Express: rotas de API e pipeline de SSR."
+      },
+      {
+        "id": "a5",
+        "path": "src/layouts/",
+        "description": "Header, Footer e shell da aplicação."
+      },
+      {
+        "id": "a6",
+        "path": "src/lib/",
+        "description": "Utilitários, rotas SEO, metadados do site."
+      }
+    ]
+  },
+  "contribute": {
+    "title": "Como contribuir",
+    "subtitle": "Toda contribuição é bem-vinda — de correções de dados a novas funcionalidades.",
+    "steps": [
+      {
+        "id": "c1",
+        "number": "01",
+        "title": "Fork o repositório",
+        "description": "Crie uma cópia do projeto na sua conta GitHub."
+      },
+      {
+        "id": "c2",
+        "number": "02",
+        "title": "Crie uma branch",
+        "description": "Use nomes descritivos: feature/novo-indicador ou fix/calculo-icf."
+      },
+      {
+        "id": "c3",
+        "number": "03",
+        "title": "Faça suas alterações",
+        "description": "Siga os padrões de código existentes. Documente mudanças nos dados fiscais."
+      },
+      {
+        "id": "c4",
+        "number": "04",
+        "title": "Abra um Pull Request",
+        "description": "Descreva o que foi alterado e por quê. A equipe revisará em até 5 dias úteis."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Quer colaborar com os dados?",
+    "subtitle": "Se você é pesquisador, jornalista ou servidor público com acesso a dados fiscais, entre em contato. Juntos podemos ampliar a cobertura do observatório.",
+    "button": "Entrar em contato",
+    "buttonUrl": "/contato"
+  }
+}

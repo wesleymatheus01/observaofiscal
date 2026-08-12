@@ -1,0 +1,179 @@
+{
+  "pages/home/hero-brasilia": {
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "moods": "cool,bold",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/651322636",
+    "searchQuery": "Brasília Congresso Nacional aerial view editorial clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2274859518",
+      "https://img1.wsimg.com/isteam/getty/2208566638"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-12T01:50:33.468Z",
+    "lastUpdated": "2026-08-12T01:50:33.468Z",
+    "gettyId": "651322636",
+    "alternativeGettyIds": [
+      "2274859518",
+      "2208566638"
+    ]
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/3b146c81-7d6f-4a8c-9be7-06374c762641/horizontal-transparent-46f2856f-3f3e-4a76-ab74-52eba6b2c376/logo-logo.png",
+    "searchQuery": "Same modernist Brasília-inspired design, recolored for a light background — use ",
+    "alternatives": [],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-transparent-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png": {
+        "sessionId": "10b52ab1-feb8-47d4-99b9-7747151b939e",
+        "logoId": "895e27d7-b725-4542-973e-cece24e1e0e8",
+        "groupId": "b5c3b9da-1ccd-45b4-862f-691a4e9c58ac"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-transparent-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png": {
+        "sessionId": "95c406a9-c8b1-4f7e-b891-5011c359a1ad",
+        "logoId": "fcc24879-a033-4e16-8d4b-4359096c80df",
+        "groupId": "0944bde8-9d78-403d-b59d-98201789b97c"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/163899bc-47e4-47dd-b13d-2af5984af282/horizontal-transparent-2f70efae-41e3-4aa6-aede-bf211465e76c/logo-logo.png": {
+        "sessionId": "163899bc-47e4-47dd-b13d-2af5984af282",
+        "logoId": "2f70efae-41e3-4aa6-aede-bf211465e76c",
+        "groupId": "0944bde8-9d78-403d-b59d-98201789b97c"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-transparent-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png": {
+        "sessionId": "76577851-d31b-41d8-b35c-0a03c2eb9331",
+        "logoId": "bb322518-72d6-4d85-85bc-d5010b0f639b",
+        "groupId": "0ec3f87c-041c-4598-b195-c4af79c03ec6"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/3b146c81-7d6f-4a8c-9be7-06374c762641/horizontal-transparent-46f2856f-3f3e-4a76-ab74-52eba6b2c376/logo-logo.png": {
+        "sessionId": "3b146c81-7d6f-4a8c-9be7-06374c762641",
+        "logoId": "46f2856f-3f3e-4a76-ab74-52eba6b2c376",
+        "groupId": "0ec3f87c-041c-4598-b195-c4af79c03ec6"
+      }
+    },
+    "logoGroupId": "0ec3f87c-041c-4598-b195-c4af79c03ec6",
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-transparent-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-original-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-transparent-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-original-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-transparent-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-original-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-transparent-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-transparent-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-transparent-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-transparent-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-transparent-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-transparent-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png"
+    },
+    "landscapeMockupUrlMap": {},
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-transparent-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-mockup-mug-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-mockup-card-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-mockup-tshirt-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/10b52ab1-feb8-47d4-99b9-7747151b939e/horizontal-mockup-box-895e27d7-b725-4542-973e-cece24e1e0e8/logo-logo.png"
+        }
+      ],
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-transparent-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-mockup-mug-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-mockup-card-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-mockup-tshirt-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/95c406a9-c8b1-4f7e-b891-5011c359a1ad/horizontal-mockup-box-fcc24879-a033-4e16-8d4b-4359096c80df/logo-logo.png"
+        }
+      ],
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-transparent-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-mockup-mug-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-mockup-card-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-mockup-tshirt-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-mockup-box-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png"
+        }
+      ]
+    },
+    "userModified": false,
+    "createdAt": "2026-08-12T01:51:12.162Z",
+    "lastUpdated": "2026-08-12T02:41:03.158Z",
+    "surfaceMode": "light",
+    "generatedForSurfaceColor": "#FAFAF7",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/76577851-d31b-41d8-b35c-0a03c2eb9331/horizontal-transparent-bb322518-72d6-4d85-85bc-d5010b0f639b/logo-logo.png",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/3b146c81-7d6f-4a8c-9be7-06374c762641/horizontal-transparent-46f2856f-3f3e-4a76-ab74-52eba6b2c376/logo-logo.png"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/822358c3-3d14-433a-bd0c-2124a7eb0534/favicon-transparent-70f131c3-ae18-4af8-babf-f8e922b7fc64/logo-logo.png",
+    "searchQuery": "Extract the geometric eye glyph only — the two clean arcs and central circle — a",
+    "alternatives": [],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/d0d3472e-4cfa-4ce0-bfbb-114634c68280/favicon-transparent-c4c72776-42a3-4a08-bae0-f3968598d1e5/logo-logo.png": {
+        "sessionId": "d0d3472e-4cfa-4ce0-bfbb-114634c68280",
+        "logoId": "c4c72776-42a3-4a08-bae0-f3968598d1e5",
+        "groupId": "b5c3b9da-1ccd-45b4-862f-691a4e9c58ac"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/dc5cc762-966e-4aec-b1e8-a323fe084485/favicon-transparent-1f4ea492-b30c-4230-b7c1-53fbb05dc1ac/logo-logo.png": {
+        "sessionId": "dc5cc762-966e-4aec-b1e8-a323fe084485",
+        "logoId": "1f4ea492-b30c-4230-b7c1-53fbb05dc1ac",
+        "groupId": "0944bde8-9d78-403d-b59d-98201789b97c"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/c31799a5-246a-4844-b9de-b44e06ff82ee/favicon-transparent-40198372-82b6-4efd-8a76-fae32989aa6d/logo-logo.png": {
+        "sessionId": "c31799a5-246a-4844-b9de-b44e06ff82ee",
+        "logoId": "40198372-82b6-4efd-8a76-fae32989aa6d",
+        "groupId": "0ec3f87c-041c-4598-b195-c4af79c03ec6"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/822358c3-3d14-433a-bd0c-2124a7eb0534/favicon-transparent-70f131c3-ae18-4af8-babf-f8e922b7fc64/logo-logo.png": {
+        "sessionId": "822358c3-3d14-433a-bd0c-2124a7eb0534",
+        "logoId": "70f131c3-ae18-4af8-babf-f8e922b7fc64",
+        "groupId": "0ec3f87c-041c-4598-b195-c4af79c03ec6"
+      }
+    },
+    "logoGroupId": "0ec3f87c-041c-4598-b195-c4af79c03ec6",
+    "userModified": false,
+    "createdAt": "2026-08-12T01:51:32.989Z",
+    "lastUpdated": "2026-08-12T02:41:27.747Z",
+    "surfaceMode": "dark",
+    "generatedForSurfaceColor": "#0D6E7A",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/d0d3472e-4cfa-4ce0-bfbb-114634c68280/favicon-transparent-c4c72776-42a3-4a08-bae0-f3968598d1e5/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/dec810b4-6965-4c6e-a0bb-2553d5aa0d48/session/822358c3-3d14-433a-bd0c-2124a7eb0534/favicon-transparent-70f131c3-ae18-4af8-babf-f8e922b7fc64/logo-logo.png"
+  }
+}

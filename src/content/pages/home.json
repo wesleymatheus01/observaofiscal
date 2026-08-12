@@ -1,0 +1,171 @@
+{
+  "hero": {
+    "title": "Fiscalidade pública sob o olhar da sociedade",
+    "subtitle": "Acompanhe em tempo real como União, Estados e Municípios cumprem a Lei de Responsabilidade Fiscal. Dados públicos, análise independente, linguagem acessível.",
+    "ctaPrimary": "Ver Painel de Indicadores",
+    "ctaSecondary": "Consultar Ranking",
+    "stats": [
+      {
+        "id": "stat-1",
+        "value": 5570,
+        "suffix": "",
+        "label": "entes monitorados",
+        "prefix": ""
+      },
+      {
+        "id": "stat-2",
+        "value": 62,
+        "suffix": "%",
+        "label": "em conformidade com a LRF",
+        "prefix": ""
+      },
+      {
+        "id": "stat-3",
+        "value": 26,
+        "suffix": "",
+        "label": "estados acompanhados",
+        "prefix": ""
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "Como funciona",
+    "subtitle": "Um processo rigoroso de coleta, análise e publicação de dados fiscais públicos.",
+    "steps": [
+      {
+        "id": "step-1",
+        "number": "01",
+        "title": "Coletamos dados",
+        "description": "Extraímos automaticamente os relatórios de gestão fiscal (RGF) e execução orçamentária (RREO) publicados pelos entes federativos no SICONFI e Portal da Transparência."
+      },
+      {
+        "id": "step-2",
+        "number": "02",
+        "title": "Analisamos conformidade",
+        "description": "Aplicamos os critérios da Lei de Responsabilidade Fiscal (LC 101/2000) para calcular indicadores de conformidade, limites de gastos e endividamento."
+      },
+      {
+        "id": "step-3",
+        "number": "03",
+        "title": "Publicamos resultados",
+        "description": "Disponibilizamos os resultados em painéis interativos, rankings e relatórios periódicos — em linguagem acessível para qualquer cidadão."
+      }
+    ]
+  },
+  "ranking": {
+    "title": "Destaques do Ranking",
+    "subtitle": "Os estados com maior e menor conformidade com a Lei de Responsabilidade Fiscal no último período avaliado.",
+    "topStates": [
+      {
+        "id": "rank-1",
+        "name": "Mato Grosso do Sul",
+        "uf": "MS",
+        "score": 94,
+        "status": "conforme"
+      },
+      {
+        "id": "rank-2",
+        "name": "Santa Catarina",
+        "uf": "SC",
+        "score": 91,
+        "status": "conforme"
+      },
+      {
+        "id": "rank-3",
+        "name": "Minas Gerais",
+        "uf": "MG",
+        "score": 88,
+        "status": "conforme"
+      },
+      {
+        "id": "rank-4",
+        "name": "Paraná",
+        "uf": "PR",
+        "score": 86,
+        "status": "conforme"
+      },
+      {
+        "id": "rank-5",
+        "name": "Goiás",
+        "uf": "GO",
+        "score": 83,
+        "status": "conforme"
+      }
+    ],
+    "bottomStates": [
+      {
+        "id": "rank-6",
+        "name": "Rio de Janeiro",
+        "uf": "RJ",
+        "score": 41,
+        "status": "critico"
+      },
+      {
+        "id": "rank-7",
+        "name": "Rio Grande do Norte",
+        "uf": "RN",
+        "score": 48,
+        "status": "alerta"
+      },
+      {
+        "id": "rank-8",
+        "name": "Alagoas",
+        "uf": "AL",
+        "score": 52,
+        "status": "alerta"
+      },
+      {
+        "id": "rank-9",
+        "name": "Maranhão",
+        "uf": "MA",
+        "score": 55,
+        "status": "alerta"
+      },
+      {
+        "id": "rank-10",
+        "name": "Piauí",
+        "uf": "PI",
+        "score": 58,
+        "status": "alerta"
+      }
+    ],
+    "cta": "Ver ranking completo"
+  },
+  "reports": {
+    "title": "Últimos Relatórios",
+    "subtitle": "Análises periódicas sobre o cumprimento da LRF por ente federativo.",
+    "items": [
+      {
+        "id": "report-1",
+        "title": "Relatório de Conformidade Fiscal — 2º Semestre 2024",
+        "date": "Fevereiro 2025",
+        "entity": "União Federal",
+        "category": "Relatório Semestral",
+        "description": "Análise completa dos indicadores de gastos com pessoal, dívida pública e resultado primário da União no segundo semestre de 2024."
+      },
+      {
+        "id": "report-2",
+        "title": "Ranking Estadual de Responsabilidade Fiscal 2024",
+        "date": "Janeiro 2025",
+        "entity": "Estados",
+        "category": "Ranking Anual",
+        "description": "Classificação dos 26 estados e Distrito Federal por grau de conformidade com os limites e metas da Lei de Responsabilidade Fiscal."
+      },
+      {
+        "id": "report-3",
+        "title": "Municípios em Alerta: Gastos com Pessoal Acima do Limite",
+        "date": "Dezembro 2024",
+        "entity": "Municípios",
+        "category": "Alerta Fiscal",
+        "description": "Identificação dos municípios que ultrapassaram o limite prudencial de 51,3% da receita corrente líquida com gastos de pessoal."
+      }
+    ],
+    "cta": "Ver todos os relatórios"
+  },
+  "cta": {
+    "title": "Acompanhe a saúde fiscal do Brasil",
+    "subtitle": "Receba alertas quando novos relatórios forem publicados e fique por dentro dos indicadores fiscais dos entes que você acompanha.",
+    "button": "Cadastrar alertas",
+    "note": "Gratuito. Sem spam. Apenas dados que importam."
+  }
+}
